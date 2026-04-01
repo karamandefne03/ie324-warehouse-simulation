@@ -71,5 +71,5 @@ This project demonstrates:
 
 ---
 
-## 📌 Notes
+## Notes
 The simulation was run over a 10-day horizon and includes both operational logic and statistical performance outputs.
